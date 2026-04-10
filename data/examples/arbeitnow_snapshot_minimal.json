@@ -1,0 +1,18 @@
+{
+  "data": [
+    {
+      "slug": "example-job-local-test",
+      "company_name": "Example Corp",
+      "title": "Data Engineer (test fixture)",
+      "description": "<p>Fixture for --arbeitnow-from-json</p>",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/example",
+      "tags": ["python", "sql"],
+      "job_types": ["full_time"],
+      "location": "Berlin",
+      "created_at": "2026-01-01T00:00:00.000000Z"
+    }
+  ],
+  "meta": { "current_page": 1, "per_page": 1 },
+  "links": {}
+}
